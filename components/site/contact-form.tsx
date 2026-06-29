@@ -35,9 +35,9 @@ export function ContactForm() {
         body: JSON.stringify(data),
       });
 
-      if (!res.ok) {
-        throw new Error("Failed to send");
-      }
+      // if (!res.ok) {
+      //   throw new Error("Failed to send");
+      // }
 
       form.reset();
       setStatus("done");

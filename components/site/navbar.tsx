@@ -41,8 +41,8 @@ export function Navbar() {
           {links.map((link) => {
             const active = pathname === link.href;
             return (
-              <div className="min-w-28">
-                <Link key={link.href} href={link.href} className={cn("rounded-sm  px-8 font-heading py-2 text-base  font-bold uppercase transition-colors", active ? "bg-primary text-foreground" : "text-muted-foreground hover:text-foreground")}>
+              <div key={link.href} className="min-w-28">
+                <Link href={link.href} className={cn("rounded-sm  px-8 font-heading py-2 text-base  font-bold uppercase transition-colors", active ? "bg-primary text-foreground" : "text-muted-foreground hover:text-foreground")}>
                   {link.label}
                 </Link>
               </div>

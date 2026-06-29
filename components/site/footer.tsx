@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { AtSign, MessageCircle, Send, Share2 } from "lucide-react";
+import { FaLinkedinIn, FaXTwitter, FaInstagram, FaGithub } from "react-icons/fa6";
 
 const nav = [
   { href: "/", label: "Home" },
@@ -8,9 +9,8 @@ const nav = [
 ];
 
 const socials = [
-  { href: "https://www.linkedin.com", label: "LinkedIn", icon: Share2 },
-  { href: "https://twitter.com", label: "Twitter", icon: MessageCircle },
-  { href: "mailto:hello@futuresend.app", label: "Email", icon: AtSign },
+  { href: "https://www.linkedin.com/in/ethan-ramolia-795b85419/", label: "LinkedIn", icon: FaLinkedinIn },
+  { href: "mailto:ethanramolia@gmail.com", label: "Email", icon: AtSign },
 ];
 
 export function Footer() {
@@ -26,11 +26,11 @@ export function Footer() {
           </div>
 
           <div className="flex flex-col gap-4">
-            <span className="text-sm font-semibold text-foreground">Navigation</span>
+            <span className="text-sm font-bold font-heading text-foreground">Navigation</span>
             <ul className="flex flex-col gap-2">
               {nav.map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href} className="text-muted-foreground transition-colors hover:text-foreground">
+                  <Link href={item.href} className="text-muted-foreground font-heading  transition-colors hover:text-foreground">
                     {item.label}
                   </Link>
                 </li>
@@ -39,7 +39,7 @@ export function Footer() {
           </div>
 
           <div className="flex flex-col gap-4">
-            <span className="text-sm font-semibold text-foreground">Follow</span>
+            <span className="text-sm font-bold font-heading  text-foreground">Follow</span>
             <div className="flex gap-3">
               {socials.map((s) => (
                 <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label} className="flex size-10 items-center justify-center rounded-xl border border-border bg-background text-muted-foreground transition-colors hover:border-primary/30 hover:text-primary">

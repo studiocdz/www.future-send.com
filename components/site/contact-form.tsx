@@ -74,7 +74,7 @@ export function ContactForm() {
         <textarea id="message" name="message" required rows={5} placeholder="Tell us how we can help…" className={cn(fieldClasses, "resize-none")} />
       </div>
 
-      <button type="submit" disabled={status === "submitting"} className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-primary px-6 font-bold text-foreground shadow-sm shadow-primary/20 transition-all hover:bg-primary/90 disabled:opacity-70">
+      <button type="submit" disabled={status === "submitting"} className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-primary px-6 font-bold text-foreground shadow-sm shadow-primary/20 transition-all hover:bg-primary/60 disabled:opacity-70">
         {status === "idle" ? (
           <>
             Send Message <Send className="size-4" />
